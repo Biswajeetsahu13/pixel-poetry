@@ -1,6 +1,6 @@
 # 🎨 Pixel Poetry
 
-**Pixel Poetry** is a creative and interactive web application designed to combine visual creativity with digital expression. It provides a simple and engaging interface for users to explore a beautiful pixel-inspired experience.
+**Pixel Poetry** is a creative and interactive web application designed to combine visual creativity with digital expression. It provides a simple and engaging interface for users to explore a beautiful pixel-inspired experience.  (IT IS TRUE AI HELP ME!!! )
 
 ## 🌟 Features
 
