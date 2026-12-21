@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pixel Poetry — Photo to ASCII</title>
+  <link rel="icon" href="assets/heart.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="assets/sample.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header>
+    <strong><img width="32" src="assets/heart.svg" alt="">PIXEL POETRY</strong>
+    <span>Designed by <b>BS</b></span>
+  </header>
+  <main>
+    <section>
+      <div class="label">ASCII PORTRAIT STUDIO</div>
+      <h1>Your memories,<br><em>written in code.</em></h1>
+      <p>Turn a photo into a portrait made of characters.</p>
+      <div class="modes" role="group" aria-label="Portrait style">
+        <button aria-pressed="true" id="mono"><i></i>Black &amp; White</button>
+        <button aria-pressed="false" id="colour"><i></i>Colourful</button>
+      </div>
+      <div class="actions">
+        <input type="file" id="file" hidden accept="image/jpeg,image/png,image/webp">
+        <button id="upload"><svg viewBox="0 0 24 24"><path d="M12 16V3m-5 5 5-5 5 5M4 15v5h16v-5"/></svg>Upload photo</button>
+        <button id="save" disabled><svg viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Save PNG</button>
+      </div>
+      <small role="status"></small>
+    </section>
+    <canvas aria-label="ASCII portrait preview"></canvas>
+  </main>
+</body>
+</html>
